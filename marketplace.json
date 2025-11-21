@@ -1,0 +1,42 @@
+[
+  {
+    "id": "56faa86f-9396-424f-989b-c7e4318d9dfa",
+    "itemId": "GoldShield",
+    "sellerUsername": "liorman",
+    "price": 4000,
+    "createdAt": 1763727258464,
+    "sold": true,
+    "buyerUsername": "test",
+    "soldAt": 1763727286104
+  },
+  {
+    "id": "932eab4d-c9d1-41b5-a985-5ff0f23d9956",
+    "itemId": "NinjaMask",
+    "sellerUsername": "liorman",
+    "price": 950,
+    "createdAt": 1763727706129,
+    "sold": true,
+    "buyerUsername": "test",
+    "soldAt": 1763727717867
+  },
+  {
+    "id": "efffab52-3500-4484-ad35-83b9ce7daabb",
+    "itemId": "NinjaMask",
+    "sellerUsername": "test",
+    "price": 950,
+    "createdAt": 1763727808601,
+    "sold": true,
+    "buyerUsername": "liorman",
+    "soldAt": 1763727825852
+  },
+  {
+    "id": "0dd90f8c-e6c0-45cb-9066-04b99fc7350b",
+    "itemId": "GoldShield",
+    "sellerUsername": "test",
+    "price": 500,
+    "createdAt": 1763727935154,
+    "sold": true,
+    "buyerUsername": "liorman",
+    "soldAt": 1763727944723
+  }
+]
